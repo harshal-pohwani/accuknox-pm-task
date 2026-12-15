@@ -1,6 +1,6 @@
 # IAM Permissions Explorer: Associate PM assignment
 
-Dec 15, 2026 @Akash Litoriya
+Dec 15, 2026 @Harshal Pohwani
 
 ## Submission overview
 
