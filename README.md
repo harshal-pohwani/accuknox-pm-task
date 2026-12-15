@@ -9,8 +9,8 @@ This submission designs an IAM Permissions Explorer for AccuKnox: a view that he
 | Deliverable | Where to find it |
 | --- | --- |
 | Problem statement and user persona | Sections 1 and 2 of this document |
-| Wireframes: 3 annotated screens | Figma file (view link to be added before submission); PNG and SVG exports in the `wireframes/` folder |
-| Write-up: features, prioritization, success metrics | Section 3 of this document (one page) |
+| Wireframes: 3 annotated screens | [Figma file](https://www.figma.com/design/EIsH62nAsILygNiTfN2b7v/Accuknox-task-wireframes?node-id=0-1&t=3rRbYwTacqYTMjhX-1); PNG and SVG exports in the `wireframes/` folder |
+| Write-up: features, prioritization, success metrics | Section 3 of this document |
 
 The three screens follow one flow: **Overview** (where do I start?) → **Identity detail** (what does this identity actually need?) → **Fix** (change it without breaking anything).
 
@@ -86,15 +86,6 @@ Success means risk removed and confirmed by the next scan, not findings shown. T
 ## Wireframes
 
 Three annotated screens. The numbered pink markers match the notes panel beside each screen. Editable source: the Figma file linked above; SVG sources are in `wireframes/`.
-
-### Screen 1: Overview
-![Screen 1: Overview](wireframes/01-overview.png)
-
-### Screen 2: Identity detail
-![Screen 2: Identity detail](wireframes/02-identity-detail.png)
-
-### Screen 3: Fix permissions
-![Screen 3: Fix permissions](wireframes/03-fix-permissions.png)
 
 ## Sources
 
